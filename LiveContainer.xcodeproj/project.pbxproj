@@ -915,7 +915,6 @@
 			buildActionMask = 2147483647;
 			files = (
 				E1292C132DCA46070065E12D /* main.c in Sources */,
-							A20000000000000000000001 /* StrataProcessMemory.m in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -937,6 +936,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				A20000000000000000000001 /* StrataProcessMemory.m in Sources */,
 				E1292C072DCA434C0065E12D /* dyld_bypass_validation.m in Sources */,
 				E1292C092DCA43510065E12D /* Localization.m in Sources */,
 				E16D95742E1CD2980068EB63 /* LCMachOUtils.m in Sources */,
